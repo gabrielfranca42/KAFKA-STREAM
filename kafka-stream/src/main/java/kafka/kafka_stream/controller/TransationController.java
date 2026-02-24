@@ -1,6 +1,7 @@
 package kafka.kafka_stream.controller;
 
 
+import kafka.kafka_stream.events.Transaction;
 import kafka.kafka_stream.events.Transation;
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -31,7 +32,7 @@ public class TransationController {
             String transactionId = "txn-" + System.currentTimeMillis() + "-" + i;
             double amount = 8000 + new Random().nextDouble() * (11000 - 8000);
 
-            Transation txn = new Transation(
+            Transaction txn = new Transaction(
                     transactionId,
                     "USER_" + i,
                     amount, LocalDateTime.now().toString());
