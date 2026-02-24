@@ -2,7 +2,6 @@ package kafka.kafka_stream.controller;
 
 
 import kafka.kafka_stream.events.Transaction;
-import kafka.kafka_stream.events.Transation;
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
